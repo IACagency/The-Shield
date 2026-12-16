@@ -21,11 +21,11 @@ The preview and the paste block are identical except that the preview's "2026 Q3
 - In `shield-2026-q4-cms-paste.html`, find and replace `IMAGE_BASE_URL` with the media library folder URL (for example `https://www.uscold.com/wp-content/uploads/2026/12`).
 - Paste the block into a raw HTML / custom HTML block on a full-width row. If the row is not full width, add class `tsq4--breakout` to the outer `<div class="tsq4">`.
 - All CSS is scoped under `.tsq4`, so it should not touch the site theme.
-- Remove the review-only items before going live: the red draft banner, every pink `tsq4-flag` note, and the green "newly archived" tag. They are marked in the source.
+- Remove the review-only items before going live: the red draft banner and the green "newly archived" tag. They are marked in the source.
 
-## Open items (left flagged, as requested)
+## Open items
 
-1. Sustainability repeats the Vaidhiyanathan quote (body and pull quote) and the volunteer list (body and caption). All copies are kept, with pink flags.
+1. Sustainability repeats the Vaidhiyanathan quote (body and pull quote) and the volunteer list (body and caption). All copies are kept. The two pink review notes about them were removed at your request.
 2. Photos still to supply, each shown as a labeled placeholder with its recommended size:
    - 12 story photos at 1200 x 900 px (4:3): two each in sections 03 to 08.
    - 8 service-tile photos in What's New at 1000 x 750 px (4:3).
@@ -91,10 +91,10 @@ Copy (approved changes, listed in `copy_edits.py` in the build folder, not in th
 
 ## Section 09 Holiday and page order
 
-- New section 09 "Holiday" follows Engineering. It has a 16:9 landscape movie box beside a square animation, equal height, stacked on phones. The "In this issue" list now has 9 items.
-- The section has no headline or text, only the movie and the animation. It is still listed as "Holiday" in the "In this issue" list.
-- Movie: `images/shield-2026-q4-holiday-movie.mp4` (1280 × 720, 16:9, H.264, no audio, about 24 s) plus `images/shield-2026-q4-holiday-poster.jpg`. Re-encoded from the 58 MB original, which stays out of the repo. It is self-hosted in the CMS media library with the images. The side-panel preview shows only the poster; the movie plays in the local preview and on the site. It autoplays and loops. The original audio track was silent, so it was removed; the video is muted so browsers allow autoplay.
-- Animation: `images/shield-2026-q4-holiday-gif.jpg` (1000 × 1000) is a static frame. The supplied file was not animated. Recommended for the real one: 800 × 800 px animated GIF under 3 MB (a looping MP4 is much lighter). Swap via `HOLIDAY_GIF` in `build_q4.py`.
+- Section 09 (Holiday) is the 16:9 movie alone, edge to edge: no padding, text or page number. It autoplays, loops and has no player controls. It is still listed as "Holiday" in the "In this issue" list.
+- The section has no headline or text, only the movie. It is still listed as "Holiday" in the "In this issue" list.
+- Movie: `images/shield-2026-q4-holiday-movie.mp4` (1280 × 720, 16:9, H.264, no audio, about 24 s) plus `images/shield-2026-q4-holiday-poster.jpg`. Re-encoded from the 58 MB original, which stays out of the repo. It is self-hosted in the CMS media library with the images. The side-panel preview shows only the poster; the movie plays in the local preview and on the site. It autoplays and loops, holding the last frame for 3 seconds before restarting (the 3 seconds are built into the file). The original audio track was silent, so it was removed; the video is muted so browsers allow autoplay.
+- The square animation was removed at your request, and its image is no longer in `images/`.
 - The Shield archive list now sits at the very bottom, after the black closing band.
 
 ## Photo captions
@@ -103,8 +103,10 @@ Nine captions were drafted from facts stated in each article (sections 03, 05, 0
 
 ## Engineering video
 
-Section 08 has a YouTube embed (video id `aUgFmnxd9co`, privacy-enhanced `youtube-nocookie.com` address, 16:9) running the full text width below the story. Its caption starts "Watch:" and assumes the video is about Hebron. The CMS must allow iframes in the pasted block. The one remaining photo placeholder stays in the right column.
+Section 08 has a YouTube embed (video id `aUgFmnxd9co`, privacy-enhanced `youtube-nocookie.com` address, 16:9) at the top, over the right two columns. Text runs in a left column beside it; the rest flows in two columns under the video, with the photo placeholder at the top of the first of those. On tablets and phones the video comes first. Its caption starts "Watch:" and assumes the video is about Hebron. The CMS must allow iframes in the pasted block.
 
 ## Swire logo
 
 `images/shield-2026-q4-swire-logo.svg` is the supplied white-text Swire logo, cropped to its artwork (only the SVG viewBox changed). It sits in the black closing band under the sign-up form placeholder. Upload it to the media library with the other images (the CMS may need SVG uploads enabled). The original stays in the scratchpad, not the repo.
+
+Section 08 photo: `images/shield-2026-q4-engineering-photo-2.jpg` (1200 × 900) is the CEBA "Built by the Best Award" plaque. Its caption is drafted from the plaque text and the article, so please check it.
