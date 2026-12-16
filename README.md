@@ -114,3 +114,7 @@ Section 08 photo: `images/shield-2026-q4-engineering-photo-2.jpg` (1200 × 900) 
 ## Review link (GitHub Pages)
 
 `index.html` is a copy of the local preview, with a `noindex` tag so search engines skip it. With Pages enabled on `main` (Settings, Pages, Deploy from a branch, `main`, root), it opens at the repo's `github.io` address. Images and the Holiday movie load from `images/`. Re-copy `shield-2026-q4-preview.html` to `index.html` after any change to the preview.
+
+## Logistics video
+
+Section 06 has a second YouTube embed (video id `UdTkjY-tYhs`, privacy-enhanced address, 16:9) under the photo in the right column. Its caption is drafted from the article's ColdCast paragraph, so please check it. As with the Engineering video, the CMS must allow iframes in the pasted block.
