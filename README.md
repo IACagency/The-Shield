@@ -110,3 +110,7 @@ Section 08 has a YouTube embed (video id `aUgFmnxd9co`, privacy-enhanced `youtub
 `images/shield-2026-q4-swire-logo.svg` is the supplied white-text Swire logo, cropped to its artwork (only the SVG viewBox changed). It sits in the black closing band under the sign-up form placeholder. Upload it to the media library with the other images (the CMS may need SVG uploads enabled). The original stays in the scratchpad, not the repo.
 
 Section 08 photo: `images/shield-2026-q4-engineering-photo-2.jpg` (1200 × 900) is the CEBA "Built by the Best Award" plaque. Its caption is drafted from the plaque text and the article, so please check it.
+
+## Review link (GitHub Pages)
+
+`index.html` is a copy of the local preview, with a `noindex` tag so search engines skip it. With Pages enabled on `main` (Settings, Pages, Deploy from a branch, `main`, root), it opens at the repo's `github.io` address. Images and the Holiday movie load from `images/`. Re-copy `shield-2026-q4-preview.html` to `index.html` after any change to the preview.
