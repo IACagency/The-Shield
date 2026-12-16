@@ -6,41 +6,70 @@ Nothing here has been published. Open the files in a browser to review.
 
 | File | What it is |
 |---|---|
-| `shield-2026-q4-preview.html` | Local preview of the Q4 issue. Open this first. |
-| `shield-2026-q4-cms-paste.html` | The same issue as one paste-ready block (one `<style>` plus one `<div class="tsq4">`). No scripts, no external requests. |
+| `shield-2026-q4-preview.html` | Local preview of the Q4 issue. Open this first. It loads the photos from `images/`. |
+| `shield-2026-q4-preview-standalone.html` | The same preview with the photos embedded, for viewers that cannot load neighbouring files (for example a side panel). |
+| `shield-2026-q4-cms-paste.html` | The same issue as one paste-ready block (one `<style>` plus one `<div class="tsq4">`). No scripts. |
+| `images/` | The photos and artwork supplied so far (cover, contents graphic, CEO portrait, CEO signature, the eight What's New tile photos the three Employee Highlight slideshow photos and the two small hero photos the Operations hero photo and the two Operations story photos). All are optimized: progressive JPEG, no metadata, about 100 to 200 KB each. Originals are not kept in this folder. |
 | `the-shield-2026-q3/index.html` | Q3 2026 archive page, for `/company/the-shield-2026-q3/`. |
 | `the-shield-2026-q3/CHANGES-vs-live.diff` | Every line that differs from the live Q3 page (head and metadata only). |
 
-The preview and the paste block are identical except that the preview's "2026 Q3" archive link is relative, so it clicks through to the local Q3 page.
+The preview and the paste block are identical except that the preview's "2026 Q3" archive link and its image paths are relative.
 
 ## Pasting into the CMS
 
-- Paste `shield-2026-q4-cms-paste.html` into a raw HTML / custom HTML block on a full-width row.
-- If the row is not full width, add class `tsq4--breakout` to the outer `<div class="tsq4">`.
+- Upload the files in `images/` to the site media library.
+- In `shield-2026-q4-cms-paste.html`, find and replace `IMAGE_BASE_URL` with the media library folder URL (for example `https://www.uscold.com/wp-content/uploads/2026/12`).
+- Paste the block into a raw HTML / custom HTML block on a full-width row. If the row is not full width, add class `tsq4--breakout` to the outer `<div class="tsq4">`.
 - All CSS is scoped under `.tsq4`, so it should not touch the site theme.
 - Remove the review-only items before going live: the red draft banner, every pink `tsq4-flag` note, and the green "newly archived" tag. They are marked in the source.
 
 ## Open items (left flagged, as requested)
 
 1. Sustainability repeats the Vaidhiyanathan quote (body and pull quote) and the volunteer list (body and caption). All copies are kept, with pink flags.
-2. Every photo and caption is a labeled placeholder, including the cover, the CEO portrait, the "In this issue" photo, the sign-up form and the Swire logo.
+2. Photos still to supply, each shown as a labeled placeholder with its recommended size:
+   - 12 story photos at 1200 x 900 px (4:3): two each in sections 03 to 08.
+   - 8 service-tile photos in What's New at 1000 x 750 px (4:3).
+   - Captions for the story photos.
+   - The Swire logo (SVG, or transparent PNG 800 px wide) and the sign-up form.
+3. Supplied and in place: cover photo, contents graphic, CEO portrait and CEO signature.
 
-## Changes from the approved preview (layout only, no copy)
+## Changes from the approved preview
 
-- Photos sit beside the text on desktop, in a right-hand rail. The in-text photo placeholder moved there. On phones the order is photo, text, photo, sidebar.
-- The CEO portrait sits beside the letter. The name is set as "larry alderfer" in large lowercase serif.
+Layout:
+- Photos sit beside the text on desktop, in a right-hand rail. On phones the order is photo, text, photo, sidebar.
+- The CEO portrait sits at the top right beside the letter. The name is set as "Larry Alderfer" in large serif type.
+- The CEO letter has a pull quote block in the middle, a "Sincerely," sign-off and the signature. The pull quote sentence is lifted word for word from the letter. The sign-off wording and the name and title under it are not part of the approved letter text.
+- What's New (02) uses a navy band and a service-tile layout: the intro in two columns, then eight tiles with a photo each, then the closing quote. It has no other photos. The colon after each service name is hidden visually.
+- Customer Awards (03) has a scorecard strip of three square stat blocks under the deck, lined up with the two text columns and the photo rail: "6 key performance indicators on the scorecard", "1/2 of Magnum's North American ice cream stored and shipped", "4th award for US Cold Covington". The text is centered. The wording is approved. It is taken from the story text. On phones the blocks stack in one column.
+- Employee Highlight (04) has a new layout: a full-width hero at the top, then the headline, the story in three columns, a full-width navy pull quote, and the four SwireX ideas as four cards at the end. The large hero photo is a slideshow of three photos (about 4 seconds each, fades on its own, pauses on hover, small square markers at the bottom right, and no movement for visitors who prefer reduced motion). The two smaller hero photos next to it are static. The pull quote is a sentence lifted word for word from Andrew Pavlicin's quote, with his name and group under it. Two small triangle tabs connect the quote band to the text around it: one points up at the story from the top right, one points down at the ideas from the bottom left. The three columns become two on tablets and one on phones. Slideshow photos are placed (1920 x 1040 each). Both small photos are placed (1200 x 650 each). The hero has no placeholders left. The slideshow uses CSS only (no script), so it works when pasted into the CMS.
+- Operations (05) opens with one full-width hero photo (about 600 px tall on desktop, wide 2.4:1 crop). The kicker, headline and deck sit on top of the photo, in the clear sky area. On phones the text drops below the photo so it stays readable. The photo is 2000 x 833 px (a little under the 2400 x 1000 that would be ideal for very large screens). Beside the story: photo 1 is the Southeast locations map (1200 x 900, 4:3) and photo 2 is twice as tall (2:3, saved at 900 x 1350 to keep the file light). Both are placed. Captions are still placeholders.
+- Logistics (06) uses the honors board layout: the story in two columns with one photo beside it, then a light grey panel at the bottom with the Carrier of the Year winners as a ruled list (category on the left, carrier name in large serif type on the right). The old tall sidebar and the second photo are gone. The one photo is a placeholder (1200 x 900, 4:3). On tablets and phones the panel stacks into one column.
+- A 3px blue line separates the contents section from the CEO section.
 - The page-number badges are rounded squares, not circles.
-- Section 02 has a grey band, so no two neighbouring sections share a white background.
 - The Customer Awards blue is darker (`#1b78a8`) so white body text passes contrast. The preview's `#2a9fd8` gave about 3:1.
+- The cover teaser "ENGINEERING THE FUTURE OF COLD" is split into two lines on every screen size: "ENGINEERING THE" and "FUTURE OF COLD".
+- The cover line above the wordmark reads "US COLD".
 - The sign-up form is a labeled placeholder, because the preview's form was non-functional. The site's existing form key is `theshieldsignup`.
 - No Google Fonts request. Type is `Avenir, Avenir Next, Nunito Sans, Segoe UI, Helvetica, Arial`. A commented optional Nunito Sans link is at the top of the block.
+
+Copy (approved changes, listed in `copy_edits.py` in the build folder, not in this package):
+- All 23 em dashes were replaced: paired dashes became commas (or parentheses where the clause already had commas), single dashes became a comma or a full stop, and the dash before the pull-quote attribution was removed.
+- Export Services: "Service include" corrected to "Services include".
+- Dedicated Brokerage Division: the tile heading is now "Dedicated Freight Division". The sentence below it still says "US Cold offers a dedicated brokerage division."
+- CEO name heading: "larry alderfer" is now "Larry Alderfer".
+- "COLDShare" in the Consolidated LTL Shipping tile is now "COLDshare", matching the Operations story and the live site.
+- Export Services: removed the opening sentence "US Cold sites store refrigerated and frozen goods with within target temperature ranges until international dispatch."
+- Labeling: removed the closing sentence "USCS is trusted to provide this service as end-receiver customer demands become more detailed."
+- Four service descriptions were shortened by removing whole sentences, nothing reworded (Export Services and Labeling above, plus these two):
+  - Case Picking: removed "USCS's obligation is to fill our customer's request." and "It's also critical when shipping to many foodservice clients that do not have the need for full pallets of some items."
+  - Layer Picking: removed the "rainbow pallets" sentence and "Again, this helps drive accuracy and warehouse efficiency."
 
 ## Q3 archive page
 
 - It is the live page's HTML as fetched, with only these changes: `<title>`, `og:title`, `twitter:title`, `canonical`, `og:url`, the JSON-LD URLs and name, the oEmbed links, and one analytics page-location value.
 - The title follows the Q2 pattern ("The Shield 2026 Q3 | ...").
 - The nav link to `/company/the-shield/` is untouched.
-- The page body, including its own archive accordion, is unchanged.
+- The page body, including its own archive accordion, is unchanged. Its dashes were not edited.
 - The live page is a WordPress page (id 10923) built with page-builder shortcodes. The CMS-native way to archive it is to duplicate that page under the new slug before replacing the main page's content. This file is the reference copy of what that page renders.
 
 ## Footer archive on the main page
@@ -49,15 +78,33 @@ The preview and the paste block are identical except that the preview's "2026 Q3
 
 ## Text noticed in the approved copy (not changed)
 
-- "USCS" appears 21 times in the approved copy, including the kicker "WHAT'S NEW AT USCS". Left as written.
+- "USCS" appears 19 times, including the kicker "WHAT'S NEW AT USCS". Left as written.
 - Typos in the source, left as written:
-  - "with within" (02)
-  - "Service include" (02)
   - "to best to meet" (02)
-  - "help be win" (03)
+  - "helped us be win" (03)
   - "One of thing" (04)
   - "Investing the Florida's Future" (05)
   - "for employee" (05)
   - the missing sentence break before "Spending an afternoon" in the body quote (07)
 - "K&B Trucking" (Carrier of the Year sidebar) vs "K&B Transportation" (panelist list).
 - The closing band shows "Camden, NJ" as in the preview. There is no street address.
+
+## Section 09 Holiday and page order
+
+- New section 09 "Holiday" follows Engineering. It has a 16:9 landscape movie box beside a square animation, equal height, stacked on phones. The "In this issue" list now has 9 items.
+- The section has no headline or text, only the movie and the animation. It is still listed as "Holiday" in the "In this issue" list.
+- Movie: `images/shield-2026-q4-holiday-movie.mp4` (1280 × 720, 16:9, H.264, no audio, about 24 s) plus `images/shield-2026-q4-holiday-poster.jpg`. Re-encoded from the 58 MB original, which stays out of the repo. It is self-hosted in the CMS media library with the images. The side-panel preview shows only the poster; the movie plays in the local preview and on the site. It autoplays and loops. The original audio track was silent, so it was removed; the video is muted so browsers allow autoplay.
+- Animation: `images/shield-2026-q4-holiday-gif.jpg` (1000 × 1000) is a static frame. The supplied file was not animated. Recommended for the real one: 800 × 800 px animated GIF under 3 MB (a looping MP4 is much lighter). Swap via `HOLIDAY_GIF` in `build_q4.py`.
+- The Shield archive list now sits at the very bottom, after the black closing band.
+
+## Photo captions
+
+Nine captions were drafted from facts stated in each article (sections 03, 05, 06, 07, 08), using the "US Cold" name. They are not from the approved copy, so please check them. Sections 03, 06, 07 and 08 still have photo placeholders, so those captions were written without seeing the photos. They live in the `CAPTIONS` table in `build_q4.py`.
+
+## Engineering video
+
+Section 08 has a YouTube embed (video id `aUgFmnxd9co`, privacy-enhanced `youtube-nocookie.com` address, 16:9) running the full text width below the story. Its caption starts "Watch:" and assumes the video is about Hebron. The CMS must allow iframes in the pasted block. The one remaining photo placeholder stays in the right column.
+
+## Swire logo
+
+`images/shield-2026-q4-swire-logo.svg` is the supplied white-text Swire logo, cropped to its artwork (only the SVG viewBox changed). It sits in the black closing band under the sign-up form placeholder. Upload it to the media library with the other images (the CMS may need SVG uploads enabled). The original stays in the scratchpad, not the repo.
