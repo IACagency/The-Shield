@@ -121,3 +121,5 @@ Section 08 photo: `images/shield-2026-q4-engineering-photo-2.jpg` (1200 × 900) 
 Section 06 has a second YouTube embed (video id `UdTkjY-tYhs`, privacy-enhanced address, 16:9) under the photo in the right column. Its caption is drafted from the article's ColdCast paragraph, so please check it. As with the Engineering video, the CMS must allow iframes in the pasted block.
 
 Section 06 photo: `images/shield-2026-q4-carrier-photo.jpg` (1200 x 900) shows a speaker beside a projected slide at the Carrier Conference. Its caption is the earlier draft about the seventh annual Carrier Conference in Naperville, IL.
+
+Section 03 photo 1: `images/shield-2026-q4-awards-photo-1.jpg` (1200 x 900), a group photo with the Captain Freeze mascot. It uses the caption drafted for that slot. Photo 2 (`images/shield-2026-q4-awards-photo-2.jpg`) shows the all-warehouse meal and uses its drafted caption.
