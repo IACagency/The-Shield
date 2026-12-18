@@ -177,7 +177,25 @@ background:repeating-linear-gradient(45deg,#3d4652 0 22px,#434d5a 22px 44px);bor
 .tsq4-q{font-size:18px;margin-top:6px}
 .tsq4-addr{font-size:13px;line-height:1.7}
 .tsq4-back .tsq4-box{min-height:110px;background:#222;border-color:rgba(255,255,255,.4)}
-.tsq4-back .tsq4-signup .tsq4-box{min-height:150px}
+.tsq4-signup{background:#fff;color:#222;border-radius:6px;padding:30px 32px 32px}
+.tsq4 .tsq4-form-h{font-family:var(--serif);font-weight:400;font-size:27px;line-height:1.2;color:var(--navy);margin:0 0 6px;text-transform:none;letter-spacing:0}
+.tsq4 .tsq4-form-p{margin:0 0 20px;font-size:15px;color:#444}
+.tsq4-f>label{display:block;padding:0;margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#666}
+.tsq4-form i{font-style:normal;color:#b22}
+.tsq4-form input[type=text],.tsq4-form input[type=email]{width:100%;box-sizing:border-box;height:42px;border:1px solid #bbb;border-radius:4px;background:#fff;padding:0 12px;font:inherit;font-size:15px;color:#222}
+.tsq4-form input[type=text]:focus,.tsq4-form input[type=email]:focus{outline:2px solid var(--blue);outline-offset:0;border-color:var(--blue)}
+.tsq4-f-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.tsq4-f-lg{grid-column:1/-1;display:block;margin:0;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#666}
+.tsq4-f-row{row-gap:6px}
+.tsq4-f-row div label{display:block;margin-top:4px;font-size:12px;color:#777}
+.tsq4-f{margin-bottom:16px}
+.tsq4-f-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:22px}
+.tsq4-robot{display:flex;align-items:center;gap:12px;border:1px solid #d3d3d3;border-radius:4px;background:#f9f9f9;padding:14px 14px;font-size:14px;color:#222;cursor:pointer}
+.tsq4-robot input{width:22px;height:22px;margin:0;accent-color:var(--navy)}
+.tsq4-robot small{font-size:10px;color:#777;margin-left:18px}
+.tsq4-f-btn{background:var(--blue);color:#fff;border:0;border-radius:4px;padding:12px 26px;font:inherit;font-size:15px;font-weight:700;letter-spacing:.04em;cursor:pointer}
+.tsq4-f-btn:hover{background:var(--navy)}
+@media (max-width:560px){.tsq4-signup{padding:24px 20px}.tsq4-f-row{grid-template-columns:1fr}}
 .tsq4-back .tsq4-swire{margin-top:20px;display:flex;justify-content:flex-end}
 .tsq4-swire-logo{display:block;width:150px;max-width:100%;height:auto}
 
@@ -357,7 +375,20 @@ background:repeating-linear-gradient(45deg,#3d4652 0 22px,#434d5a 22px 44px);bor
 <footer class="tsq4-back"><div class="tsq4-wrap">
   <div><div class="tsq4-addr"><b>UNITED STATES COLD STORAGE, INC.</b><br>Camden, NJ<br>uscold.com</div>
   <div class="tsq4-mark" style="margin-top:24px" aria-label="The Shield"><small>THE</small> <b>SHIELD</b></div><div class="tsq4-q">4<sup>th</sup> QUARTER 2026</div></div>
-  <div><div class="tsq4-signup"><div class="tsq4-box" role="img" aria-label="SIGN-UP FORM PLACEHOLDER: Get a digital copy of The Shield · embed the site's existing form here (Formidable key: theshieldsignup)"><span class="tsq4-box-t">SIGN-UP FORM PLACEHOLDER</span><span class="tsq4-box-s">Get a digital copy of The Shield · embed the site's existing form here (Formidable key: theshieldsignup)</span></div></div>
+  <div><div class="tsq4-signup"><form class="tsq4-form" action="#" method="post" onsubmit="return false" novalidate>
+  <h3 class="tsq4-form-h">Want to receive a digital copy of The Shield?</h3>
+  <p class="tsq4-form-p">We're happy to add you to our mailing list!</p>
+  <div class="tsq4-f-row" role="group" aria-labelledby="tsq4-nm"><span class="tsq4-f-lg" id="tsq4-nm">Name <i>*</i></span>
+    <div><input type="text" id="tsq4-fn" name="first" autocomplete="given-name" aria-label="First name"><label for="tsq4-fn">First</label></div>
+    <div><input type="text" id="tsq4-ln" name="last" autocomplete="family-name" aria-label="Last name"><label for="tsq4-ln">Last</label></div>
+  </div>
+  <div class="tsq4-f"><label for="tsq4-co">Company <i>*</i></label><input type="text" id="tsq4-co" name="company" autocomplete="organization"></div>
+  <div class="tsq4-f"><label for="tsq4-em">Email <i>*</i></label><input type="email" id="tsq4-em" name="email" autocomplete="email"></div>
+  <div class="tsq4-f-foot">
+    <label class="tsq4-robot"><input type="checkbox" name="human"><span>I'm not a robot</span><small>reCAPTCHA</small></label>
+    <button type="submit" class="tsq4-f-btn">Submit</button>
+  </div>
+</form></div>
   <div class="tsq4-swire"><img class="tsq4-swire-logo" src="IMAGE_BASE_URL/shield-2026-q4-swire-logo.svg" width="518" height="123" alt="Swire" loading="lazy"></div></div>
 </div></footer>
 

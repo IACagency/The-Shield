@@ -49,7 +49,7 @@ Layout:
 - The Customer Awards blue is darker (`#1b78a8`) so white body text passes contrast. The preview's `#2a9fd8` gave about 3:1.
 - The cover teaser "ENGINEERING THE FUTURE OF COLD" is split into two lines on every screen size: "ENGINEERING THE" and "FUTURE OF COLD".
 - The cover line above the wordmark reads "US COLD".
-- The sign-up form is a labeled placeholder, because the preview's form was non-functional. The site's existing form key is `theshieldsignup`.
+- The sign-up form is a styled look-alike of the live form at /company/the-shield/ (same heading, fields and Submit button; Name First/Last, Company, Email, "I'm not a robot"). It is visual only and submits nothing. In the CMS, replace the `<form class="tsq4-form">` inside `.tsq4-signup` with the site's working form (Formidable key `theshieldsignup`), or keep the look-alike and wire it up there. The reCAPTCHA box is a mock, not Google's widget.
 - No Google Fonts request. Type is `Avenir, Avenir Next, Nunito Sans, Segoe UI, Helvetica, Arial`. A commented optional Nunito Sans link is at the top of the block.
 
 Copy (approved changes, listed in `copy_edits.py` in the build folder, not in this package):
@@ -110,7 +110,7 @@ Section 08 has a YouTube embed (video id `aUgFmnxd9co`, privacy-enhanced `youtub
 
 ## Swire logo
 
-`images/shield-2026-q4-swire-logo.svg` is the supplied white-text Swire logo, cropped to its artwork (only the SVG viewBox changed). It sits in the black closing band under the sign-up form placeholder. Upload it to the media library with the other images (the CMS may need SVG uploads enabled). The original stays in the scratchpad, not the repo.
+`images/shield-2026-q4-swire-logo.svg` is the supplied white-text Swire logo, cropped to its artwork (only the SVG viewBox changed). It sits in the black closing band under the sign-up form. Upload it to the media library with the other images (the CMS may need SVG uploads enabled). The original stays in the scratchpad, not the repo.
 
 Section 08 photo: `images/shield-2026-q4-engineering-photo-2.jpg` (1200 × 900) is the CEBA "Built by the Best Award" plaque. Its caption is drafted from the plaque text and the article, so please check it.
 
