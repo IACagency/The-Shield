@@ -58,6 +58,8 @@ Copy (approved changes, listed in `copy_edits.py` in the build folder, not in th
 - Dedicated Brokerage Division: the tile heading is now "Dedicated Freight Division". The sentence below it still says "US Cold offers a dedicated brokerage division."
 - CEO name heading: "larry alderfer" is now "Larry Alderfer".
 - CEO message: "I am blown away" is now "I am very impressed" (requested edit).
+- "USCS" is now "US Cold" everywhere in the Q4 issue (19 places; the kicker reads "WHAT’S NEW AT US COLD"). The Q3 archive page is unchanged.
+- Client edits (Bob): Value Added Blast Freezing "-18°C or below" is now "0°F or below"; Swire Innovation 2.0 "(see chart)" is now "(see chart below)"; Lake City range now reads "-20°F ... +34°F"; "Eddie Russel" is now "Eddie Russell"; Sustainability continued quote now opens with a quotation mark (a period was added after "Sustainable Development" to end the lead-in); Hebron features "automation", "sustainability" and "project preparation" (was "Project Prep") are bold white.
 - "COLDShare" in the Consolidated LTL Shipping tile is now "COLDshare", matching the Operations story and the live site.
 - Export Services: removed the opening sentence "US Cold sites store refrigerated and frozen goods with within target temperature ranges until international dispatch."
 - Labeling: removed the closing sentence "USCS is trusted to provide this service as end-receiver customer demands become more detailed."
@@ -79,7 +81,6 @@ Copy (approved changes, listed in `copy_edits.py` in the build folder, not in th
 
 ## Text noticed in the approved copy (not changed)
 
-- "USCS" appears 19 times, including the kicker "WHAT'S NEW AT USCS". Left as written.
 - Typos in the source, left as written:
   - "to best to meet" (02)
   - "helped us be win" (03)
