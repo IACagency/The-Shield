@@ -93,11 +93,11 @@ Copy (approved changes, listed in `copy_edits.py` in the build folder, not in th
 - "K&B Trucking" (Carrier of the Year sidebar) vs "K&B Transportation" (panelist list).
 - The closing band shows "Camden, NJ" as in the preview. There is no street address.
 
-## Sections 09 In Memoriam and 10 Holiday, and page order
+## Section 09 In Memoriam, the unnumbered Holiday movie, and page order
 
 - Section 09 is In Memoriam (Peter Roberts, 1940–2026): two columns on desktop, stacked on mobile. Left: the supplied tribute text in 3 pages with previous/next buttons. Right: a carousel of 15 photo placeholders (1200 × 900 px, 4:3), each with a caption placeholder and previous/next buttons. It is CSS only (radio buttons and labels), so it needs no scripts in the CMS. To add photos, replace each placeholder box with an `<img>` and its caption; add or remove slots by editing both the radio inputs and the `:checked` rules in the style block.
-- Section 10 (Holiday) is the 16:9 movie alone, edge to edge: no padding, text or page number. It autoplays, loops and has no player controls. It is still listed as "Holiday" in the "In this issue" list.
-- The section has no headline or text, only the movie. It is still listed as "Holiday" in the "In this issue" list.
+- Holiday is now unnumbered and sits between 03 Customer Awards and 04 Employee Highlight (id `tsq4-holiday`). It is not in the "In this issue" list, so the list has nine items (In Memoriam is 09). It is the 16:9 movie alone, edge to edge: no padding, text or page number. It autoplays, loops and has no player controls. It is still listed as "Holiday" in the "In this issue" list.
+- The section has no headline or text, only the movie. It is not listed in the "In this issue" list.
 - Movie: `images/shield-2026-q4-holiday-movie.mp4` (1280 × 720, 16:9, H.264, no audio, about 24 s) plus `images/shield-2026-q4-holiday-poster.jpg`. Re-encoded from the 58 MB original, which stays out of the repo. It is self-hosted in the CMS media library with the images. The side-panel preview shows only the poster; the movie plays in the local preview and on the site. It autoplays and loops, holding the last frame for 3 seconds before restarting (the 3 seconds are built into the file). The original audio track was silent, so it was removed; the video is muted so browsers allow autoplay.
 - The square animation was removed at your request, and its image is no longer in `images/`.
 - The Shield archive list now sits at the very bottom, after the black closing band.
