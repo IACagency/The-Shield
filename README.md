@@ -60,6 +60,7 @@ Copy (approved changes, listed in `copy_edits.py` in the build folder, not in th
 - CEO message: "I am blown away" is now "I am very impressed" (requested edit).
 - "USCS" is now "US Cold" everywhere in the Q4 issue (19 places; the kicker reads "WHAT’S NEW AT US COLD"). The Q3 archive page is unchanged.
 - "Brokerage" is now "Freight" in the Dedicated Freight Division tile ("dedicated freight division"), the Swire Innovation quote ("our freight team") and the sentence after it ("Because freight often needs"). "brokers" in the same tile is unchanged.
+- CEO letter updated to the newly supplied text. Three changes from before: "(see in memoriam below)" after "Peter Roberts", "onto our Phenix WES" (was "onto Phenix") and "make the platform even better" (was "better"). The letter now matches the supplied copy word for word.
 - Client edits (Bob): Value Added Blast Freezing "-18°C or below" is now "0°F or below"; Swire Innovation 2.0 "(see chart)" is now "(see chart below)"; Lake City range now reads "-20°F ... +34°F"; "Eddie Russel" is now "Eddie Russell"; Sustainability continued quote now opens with a quotation mark (a period was added after "Sustainable Development" to end the lead-in); Hebron features "automation", "sustainability" and "project preparation" (was "Project Prep") are bold white.
 - "COLDShare" in the Consolidated LTL Shipping tile is now "COLDshare", matching the Operations story and the live site.
 - Export Services: removed the opening sentence "US Cold sites store refrigerated and frozen goods with within target temperature ranges until international dispatch."
@@ -92,9 +93,10 @@ Copy (approved changes, listed in `copy_edits.py` in the build folder, not in th
 - "K&B Trucking" (Carrier of the Year sidebar) vs "K&B Transportation" (panelist list).
 - The closing band shows "Camden, NJ" as in the preview. There is no street address.
 
-## Section 09 Holiday and page order
+## Sections 09 In Memoriam and 10 Holiday, and page order
 
-- Section 09 (Holiday) is the 16:9 movie alone, edge to edge: no padding, text or page number. It autoplays, loops and has no player controls. It is still listed as "Holiday" in the "In this issue" list.
+- Section 09 is In Memoriam (Peter Roberts, 1940–2026): two columns on desktop, stacked on mobile. Left: the supplied tribute text in 3 pages with previous/next buttons. Right: a carousel of 15 photo placeholders (1200 × 900 px, 4:3), each with a caption placeholder and previous/next buttons. It is CSS only (radio buttons and labels), so it needs no scripts in the CMS. To add photos, replace each placeholder box with an `<img>` and its caption; add or remove slots by editing both the radio inputs and the `:checked` rules in the style block.
+- Section 10 (Holiday) is the 16:9 movie alone, edge to edge: no padding, text or page number. It autoplays, loops and has no player controls. It is still listed as "Holiday" in the "In this issue" list.
 - The section has no headline or text, only the movie. It is still listed as "Holiday" in the "In this issue" list.
 - Movie: `images/shield-2026-q4-holiday-movie.mp4` (1280 × 720, 16:9, H.264, no audio, about 24 s) plus `images/shield-2026-q4-holiday-poster.jpg`. Re-encoded from the 58 MB original, which stays out of the repo. It is self-hosted in the CMS media library with the images. The side-panel preview shows only the poster; the movie plays in the local preview and on the site. It autoplays and loops, holding the last frame for 3 seconds before restarting (the 3 seconds are built into the file). The original audio track was silent, so it was removed; the video is muted so browsers allow autoplay.
 - The square animation was removed at your request, and its image is no longer in `images/`.
